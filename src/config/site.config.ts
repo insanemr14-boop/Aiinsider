@@ -156,7 +156,8 @@ export const SITE: SiteConfig = {
 
   newsletter: {
     enabled: true,
-    endpoint: '/api/newsletter',
+    // Shared RioCloud lead endpoint: signups arrive by email at info@riocloudsolutions.com.
+    endpoint: 'https://dentistseo.dpdns.org/api/lead',
     heading: 'The AIInsider Briefing',
     body: 'The AI signal without the hype — new models, tools worth your time and what actually shipped. One email, no vendor pitches.',
     buttonLabel: 'Subscribe',
