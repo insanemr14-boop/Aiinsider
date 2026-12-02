@@ -13,7 +13,8 @@ updatedDate: 2026-12-02
 featured: false
 editorsPick: false
 trending: true
-heroAlt: "Grid of abstract generated artwork panels in varying styles representing different image models"
+heroImage: "/images/best-ai-image-generators-hero.webp"
+heroAlt: "The same golden retriever grooming prompt rendered by Design.com, Canva AI and Adobe Firefly, side by side"
 faq:
   - question: "Which AI image generator is best for beginners?"
     answer: "Midjourney and the image generation built into mainstream chat assistants require the least setup and produce good results from casual prompts. Midjourney gives you the strongest default aesthetic with almost no configuration, while chat-based generators are easier if you want to describe an edit in plain language rather than learn parameter syntax."
