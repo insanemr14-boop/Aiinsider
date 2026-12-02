@@ -61,7 +61,17 @@ export const AUTHORS: Author[] = [
     role: 'Tools & Reviews Desk',
     initials: 'RV',
     accent: '#10B981',
-    bio: 'The reviews desk evaluates AI tools hands-on against consistent criteria, publishes the limitations alongside the strengths, and takes no payment for coverage.',
+    bio: 'The reviews desk evaluates AI tools hands-on against consistent criteria, publishes the limitations alongside the strengths, and takes no payment for its reviews. Paid placements are always labelled Sponsored and kept separate from editorial judgement.',
+  },
+  {
+    slug: 'design-com',
+    name: 'Design.com',
+    type: 'Organization',
+    role: 'Sponsored partner',
+    initials: 'DC',
+    accent: '#2563EB',
+    url: 'https://www.design.com/',
+    bio: 'Sponsored content supplied by Design.com, an online design platform with AI logo, image and branding tools. Sponsored posts are labelled as such, contain at most one paid link marked rel="sponsored", and are edited by AIInsider only for style and accuracy.',
   },
 ];
 

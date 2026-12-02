@@ -14,6 +14,7 @@
  * Exits non-zero on any error, so it is safe to chain before a build.
  */
 import { readdir, readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 
@@ -248,6 +249,8 @@ function checkLink(file, href) {
   const normalized = clean.endsWith('/') || clean.includes('.') ? clean : `${clean}/`;
 
   if (KNOWN_ROUTES.has(normalized)) return;
+  // Static files served from public/ (inline article images and the like).
+  if (clean.includes('.') && existsSync(fileURLToPath(new URL(`../public${clean}`, import.meta.url)))) return;
 
   const article = normalized.match(/^\/articles\/([^/]+)\/$/);
   if (article) {
