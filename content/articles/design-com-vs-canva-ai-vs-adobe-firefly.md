@@ -14,6 +14,17 @@ editorsPick: false
 trending: false
 heroImage: "/images/sponsored/design-com/cmp-result-designcom.webp"
 heroAlt: "Golden retriever on a grooming table, generated with Design.com from the test prompt"
+faq:
+  - question: "Which AI image generator is best for small businesses?"
+    answer: "It depends on the workflow. Design.com suits owners who want to generate an image and turn it into branded marketing material in one place, Canva AI suits teams that already build social posts and presentations from templates, and Adobe Firefly suits designers who need detailed generative editing and Photoshop integration."
+  - question: "Is there a free AI image generator among Design.com, Canva AI and Adobe Firefly?"
+    answer: "All three offer free access. Design.com lets you generate images without an account, Canva Free includes limited AI image generation, and Adobe Firefly has a free tier with a limited number of generations."
+  - question: "How much do Design.com, Canva Pro and Adobe Firefly cost?"
+    answer: "In US dollars, Design.com paid plans start at $4 a month billed annually (as supplied by Design.com), Canva Pro is $12 a month billed annually, and Firefly Standard is $9.99 a month with 2,000 generative credits. Prices vary by region and promotion."
+  - question: "Does Adobe Firefly include unlimited image generations?"
+    answer: "Not on every plan. At the time of writing, Adobe includes unlimited image generations on select models for the first year with Firefly Pro and higher plans; Firefly Standard relies on monthly generative credits."
+  - question: "Can I add my logo and brand colors to AI-generated images?"
+    answer: "Yes. Design.com and Canva both let you place generated images into templates and apply logos, colors and fonts, with Canva's Brand Kit on eligible paid plans. Adobe Firefly focuses on creating and editing images, so finished layouts usually happen in another Adobe app."
 ---
 
 <p class="not-prose" style="border:1px solid currentColor;border-radius:.6rem;padding:.75rem 1rem;font-size:.9rem;opacity:.9"><strong>Sponsored.</strong> This comparison is a sponsored post by Design.com. It was written by Design.com and edited by AIInsider for style and accuracy; we checked the Canva AI and Adobe Firefly prices and features against their official sites. <a href="/editorial-policy/#sponsored">How sponsorship works</a>.</p>
@@ -122,7 +133,7 @@ Canva offers a free plan with limited AI access. Its paid subscriptions provide 
 - **Canva Pro:** $12/month billed annually ($144 a year), with increased AI access, premium assets and additional branding tools.
 - **Canva Business:** about $20.83/month per person billed annually, with higher AI allowances and team features.
 
-Canva's AI usage limits vary by plan and feature.
+Canva's AI usage limits vary by plan and feature. Source: [Canva pricing](https://www.canva.com/pricing/).
 
 ### Adobe Firefly
 
@@ -132,7 +143,7 @@ Adobe Firefly offers limited free generations, while paid subscriptions provide 
 - **Firefly Standard:** $9.99/month, including 2,000 monthly generative credits.
 - **Firefly Pro:** $19.99/month, including 4,000 monthly generative credits.
 
-Generative credits are used for image and video generation, including partner AI models. At the time of writing, Adobe also includes unlimited image generations on select models for the first year with Firefly Pro and higher plans.
+Generative credits are used for image and video generation, including partner AI models. At the time of writing, Adobe also includes unlimited image generations on select models for the first year with Firefly Pro and higher plans. Source: [Adobe Firefly plans](https://www.adobe.com/products/firefly/plans.html).
 
 ## Which AI image generator should small businesses choose?
 
