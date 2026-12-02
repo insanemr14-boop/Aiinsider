@@ -65,6 +65,11 @@ Free image generation is available without an account, with a limited number of 
 
 The tradeoff is technical flexibility. Design.com prioritizes accessible creative workflows over the deeper model-level controls and developer integrations offered by specialist AI image platforms. Commercial use should also be assessed against the applicable licensing terms rather than assumed from the platform's marketing use cases.
 
+![Design.com AI Image Generator prompt screen](/images/sponsored/design-com/cmp-designcom-generator.webp)
+
+![Golden retriever on a grooming table, generated with Design.com from a pet-salon marketing prompt](/images/sponsored/design-com/cmp-result-designcom.webp)
+*Image generated with Design.com from a pet-grooming marketing prompt.*
+
 <p><a href="https://www.design.com/ai-image-generator" rel="sponsored noopener" target="_blank"><strong>Try the Design.com AI Image Generator &rarr;</strong></a></p>
 
 ### Midjourney
@@ -112,6 +117,8 @@ General-purpose models have narrowed this gap significantly. Ideogram's advantag
 Firefly rarely wins on raw output quality, and that is not the point of it. Its case is provenance and integration. The models are trained on licensed and public domain material, output carries Content Credentials metadata, and enterprise plans include contractual indemnification against third-party IP claims.
 
 For a regulated industry, an agency with client indemnity obligations, or any organization whose legal team asks where the training data came from, that combination is decisive regardless of benchmark position. The integration into Photoshop and Illustrator — generative fill, generative expand, vector generation — also puts the model where designers already work, which matters more than most comparisons admit.
+
+![Adobe Firefly image generation screen](/images/sponsored/design-com/cmp-adobe-firefly.webp)
 
 ### Others worth knowing
 
