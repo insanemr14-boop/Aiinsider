@@ -144,7 +144,7 @@ The best choice depends on how a business plans to use AI-generated images and w
 
 ## Final verdict
 
-Design.com, Canva AI and Adobe Firefly each offer useful ways to create custom images for small-business marketing. While all three can produce professional-looking visuals, Design.com is our top recommendation for its straightforward image generation process and integration with 50+ design tools.
+Design.com, Canva AI and Adobe Firefly each offer useful ways to create custom images for small-business marketing. While all three can produce professional-looking visuals, Design.com is a strong choice for small businesses that want a straightforward image generation process and access to 50+ design tools in one place.
 
 From creating images with simple text prompts to incorporating them into social media posts, flyers, presentations and other branded materials, Design.com helps businesses manage more of their creative work in one place.
 
