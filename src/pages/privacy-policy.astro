@@ -10,7 +10,7 @@ const analyticsEnabled = Boolean(
 
 <PageLayout
   title="Privacy Policy"
-  description={`How ${SITE.name} handles personal data — analytics, newsletter emails, cookies, retention, and your rights under GDPR and CCPA.`}
+  description={`How ${SITE.name} handles personal data: analytics, newsletter emails, cookies, retention, and your rights under GDPR and CCPA.`}
   lede="What we collect, why, and what you can do about it."
   lastUpdated={new Date('2026-08-02')}
 >
@@ -22,7 +22,7 @@ const analyticsEnabled = Boolean(
 
   <h2>Who we are</h2>
   <p>
-    {SITE.organization.legalName} publishes <strong>{SITE.domain}</strong> — AI news, tools
+    {SITE.organization.legalName} publishes <strong>{SITE.domain}</strong>: AI news, tools
     coverage, tutorials and reviews. The site is operated by
     <strong>{SITE.organization.operatedBy ?? SITE.organization.legalName}</strong>
     {SITE.organization.address
@@ -55,16 +55,16 @@ const analyticsEnabled = Boolean(
   <h3>Information you give us</h3>
   <ul>
     <li>
-      <strong>Email address</strong> — only if you subscribe to the AIInsider Briefing. It
+      <strong>Email address</strong>: only if you subscribe to the AIInsider Briefing. It
       is used to send that newsletter and nothing else. We do not add subscribers to any
       other list, and we do not share the list with tool vendors or advertisers.
     </li>
     <li>
-      <strong>Correspondence</strong> — if you email the desk, we keep your message and
+      <strong>Correspondence</strong>: if you email the desk, we keep your message and
       address so we can reply, track a correction, or process a directory submission.
     </li>
     <li>
-      <strong>Directory and prompt submissions</strong> — the product details and contact
+      <strong>Directory and prompt submissions</strong>: the product details and contact
       details you send us when proposing a listing for the
       <a href="/tools/">tool directory</a>, the <a href="/agents/">agent directory</a> or
       the <a href="/prompts/">prompt library</a>.
@@ -74,13 +74,13 @@ const analyticsEnabled = Boolean(
   <h3>Information collected automatically</h3>
   <ul>
     <li>
-      <strong>Server and CDN logs</strong> — our hosting provider records IP addresses,
+      <strong>Server and CDN logs</strong>: our hosting provider records IP addresses,
       user agents, timestamps and requested URLs to serve the page, mitigate abuse and
       absorb denial-of-service traffic. We do not use these logs to identify individual
       readers.
     </li>
     <li>
-      <strong>Theme preference</strong> — stored in your browser's local storage, never
+      <strong>Theme preference</strong>: stored in your browser's local storage, never
       transmitted to us. Details in the <a href="/cookie-policy/">cookie policy</a>.
     </li>
   </ul>
@@ -93,17 +93,17 @@ const analyticsEnabled = Boolean(
   </p>
   <ul>
     <li>
-      <strong>Google Analytics 4</strong> — aggregate page views, referrers, approximate
+      <strong>Google Analytics 4</strong>: aggregate page views, referrers, approximate
       country and device class. Optional.
       {googleAnalyticsId ? ' Currently enabled.' : ' Currently disabled.'}
     </li>
     <li>
-      <strong>Microsoft Clarity</strong> — aggregate interaction and scroll data used to
+      <strong>Microsoft Clarity</strong>: aggregate interaction and scroll data used to
       find broken layouts and unreadable pages. Optional.
       {microsoftClarityId ? ' Currently enabled.' : ' Currently disabled.'}
     </li>
     <li>
-      <strong>Cloudflare Web Analytics</strong> — privacy-preserving, cookieless page-view
+      <strong>Cloudflare Web Analytics</strong>: privacy-preserving, cookieless page-view
       counting. Optional.
       {cloudflareAnalyticsToken ? ' Currently enabled.' : ' Currently disabled.'}
     </li>
@@ -122,16 +122,16 @@ const analyticsEnabled = Boolean(
   <h2>Legal basis for processing (GDPR)</h2>
   <ul>
     <li>
-      <strong>Consent</strong> — newsletter subscription, and any non-essential analytics
+      <strong>Consent</strong>: newsletter subscription, and any non-essential analytics
       or measurement cookies. You can withdraw consent at any time.
     </li>
     <li>
-      <strong>Legitimate interests</strong> — security logging, abuse and bot mitigation,
+      <strong>Legitimate interests</strong>: security logging, abuse and bot mitigation,
       and aggregate measurement of site performance. We balance this against your rights
       and keep the data minimal.
     </li>
     <li>
-      <strong>Contract</strong> — responding to a request you sent us, such as a directory
+      <strong>Contract</strong>: responding to a request you sent us, such as a directory
       submission or a partnership enquiry.
     </li>
   </ul>
@@ -143,20 +143,20 @@ const analyticsEnabled = Boolean(
   </p>
   <ul>
     <li>
-      <strong>Cloudflare Pages</strong> — hosting and content delivery. Processes request
+      <strong>Cloudflare Pages</strong>: hosting and content delivery. Processes request
       metadata including IP address.
     </li>
     <li>
-      <strong>Google Analytics 4 / Microsoft Clarity / Cloudflare Web Analytics</strong> —
+      <strong>Google Analytics 4 / Microsoft Clarity / Cloudflare Web Analytics</strong> -
       only where configured, as described above.
     </li>
     <li>
-      <strong>Newsletter delivery provider</strong> — stores your email address and
+      <strong>Newsletter delivery provider</strong>: stores your email address and
       delivery events if you subscribe.
       <!-- Owner: name your email provider here once you have chosen one. -->
     </li>
     <li>
-      <strong>Web font delivery</strong> — font files are requested from Google Fonts,
+      <strong>Web font delivery</strong>: font files are requested from Google Fonts,
       which necessarily receives the request IP as part of serving the file.
     </li>
   </ul>
@@ -176,11 +176,11 @@ const analyticsEnabled = Boolean(
 
   <h2>Data retention</h2>
   <ul>
-    <li><strong>Newsletter address</strong> — until you unsubscribe, then deleted from the active list.</li>
-    <li><strong>Correspondence</strong> — up to 24 months, then deleted.</li>
-    <li><strong>Directory submissions</strong> — kept while the listing is live, and for 12 months after it is removed.</li>
-    <li><strong>Server and CDN logs</strong> — retained per the provider's default window, typically days rather than months.</li>
-    <li><strong>Analytics</strong> — aggregate only, retained per the provider's configured retention period.</li>
+    <li><strong>Newsletter address</strong>: until you unsubscribe, then deleted from the active list.</li>
+    <li><strong>Correspondence</strong>: up to 24 months, then deleted.</li>
+    <li><strong>Directory submissions</strong>: kept while the listing is live, and for 12 months after it is removed.</li>
+    <li><strong>Server and CDN logs</strong>: retained per the provider's default window, typically days rather than months.</li>
+    <li><strong>Analytics</strong>: aggregate only, retained per the provider's configured retention period.</li>
   </ul>
 
   <h2>Your rights</h2>

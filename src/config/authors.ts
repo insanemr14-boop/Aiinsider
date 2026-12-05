@@ -34,7 +34,7 @@ export const AUTHORS: Author[] = [
     role: 'Editorial Desk',
     initials: 'AI',
     accent: '#6366F1',
-    bio: 'The AIInsider editorial desk covers the AI industry end to end — model releases, product launches and the analysis that separates a genuine capability shift from a press cycle. Every article is checked against our editorial policy before publication.',
+    bio: 'The AIInsider editorial desk covers the AI industry end to end: model releases, product launches and the analysis that separates a genuine capability shift from a press cycle. Every article is checked against our editorial policy before publication.',
   },
   {
     slug: 'research-desk',
@@ -43,7 +43,7 @@ export const AUTHORS: Author[] = [
     role: 'Model & Research Desk',
     initials: 'RD',
     accent: '#8B5CF6',
-    bio: 'The research desk tracks the frontier labs and the open-weight ecosystem — architectures, training methods, benchmark claims and what the papers actually support.',
+    bio: 'The research desk tracks the frontier labs and the open-weight ecosystem: architectures, training methods, benchmark claims and what the papers actually support.',
   },
   {
     slug: 'engineering-desk',
@@ -52,7 +52,7 @@ export const AUTHORS: Author[] = [
     role: 'Applied Engineering Desk',
     initials: 'ED',
     accent: '#0EA5E9',
-    bio: 'The engineering desk builds with these tools daily — agents, RAG pipelines, MCP servers and AI coding assistants — and writes up what survives contact with a production codebase.',
+    bio: 'The engineering desk builds with these tools daily (agents, RAG pipelines, MCP servers and AI coding assistants) and writes up what survives contact with a production codebase.',
   },
   {
     slug: 'reviews-desk',
@@ -81,7 +81,7 @@ export function getAuthor(slug: string): Author | undefined {
   return AUTHOR_MAP.get(slug);
 }
 
-/** Never throws during build — unknown slugs fall back to the editorial desk. */
+/** Never throws during build: unknown slugs fall back to the editorial desk. */
 export function getAuthorOrFallback(slug: string): Author {
   return AUTHOR_MAP.get(slug) ?? AUTHORS[0];
 }

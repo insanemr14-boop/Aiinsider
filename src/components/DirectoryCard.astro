@@ -1,6 +1,6 @@
 ---
 /**
- * Card for a directory entry — used by both the AI Tool Directory and the AI
+ * Card for a directory entry: used by both the AI Tool Directory and the AI
  * Agent Directory, which share a schema.
  *
  * `data-category` and `data-pricing` are read by the client-side filter on the
@@ -18,7 +18,7 @@ import Rating from './Rating.astro';
 
 interface Props {
   item: DirectoryItem;
-  /** Which directory this card lives in — sets the detail-page URL prefix. */
+  /** Which directory this card lives in: sets the detail-page URL prefix. */
   base: 'tools' | 'agents';
   headingLevel?: 2 | 3;
   class?: string;
@@ -38,7 +38,7 @@ const runtime = isAgent ? RUNTIME_LABELS[d.runtime] : undefined;
 const autonomy = isAgent ? AUTONOMY_LABELS[d.autonomy] : undefined;
 const mcp = isAgent ? d.mcpSupport : false;
 
-/** Monogram fallback — no logo files to fetch, so no layout shift. */
+/** Monogram fallback: no logo files to fetch, so no layout shift. */
 const monogram = d.name
   .replace(/[^A-Za-z0-9 ]/g, '')
   .split(/\s+/)

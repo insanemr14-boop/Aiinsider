@@ -79,7 +79,7 @@ const analyticsEnabled = Boolean(
         <tr>
           <td class="border border-[var(--border)] p-2.5"><strong>Analytics</strong></td>
           <td class="border border-[var(--border)] p-2.5">
-            {analyticsEnabled ? 'Yes — see below' : 'Not currently'}
+            {analyticsEnabled ? 'Yes, see below' : 'Not currently'}
           </td>
           <td class="border border-[var(--border)] p-2.5">
             Aggregate page views and interaction data, only if a provider ID is configured
@@ -90,7 +90,7 @@ const analyticsEnabled = Boolean(
           <td class="border border-[var(--border)] p-2.5"><strong>Advertising / tracking</strong></td>
           <td class="border border-[var(--border)] p-2.5">No</td>
           <td class="border border-[var(--border)] p-2.5">
-            Ad targeting, retargeting pixels, cross-site profiling — none of this is used
+            Ad targeting, retargeting pixels, cross-site profiling: none of this is used
           </td>
           <td class="border border-[var(--border)] p-2.5">Never set</td>
         </tr>
@@ -134,7 +134,7 @@ const analyticsEnabled = Boolean(
           <td class="border border-[var(--border)] p-2.5">Cookie (Google Analytics 4)</td>
           <td class="border border-[var(--border)] p-2.5">
             Distinguishes visits for aggregate reporting. Only set if a GA4 measurement ID
-            is configured — {googleAnalyticsId ? 'currently enabled.' : 'currently disabled.'}
+            is configured: {googleAnalyticsId ? 'currently enabled.' : 'currently disabled.'}
             IP anonymisation is on and Google Signals is not enabled, so no cross-device
             advertising profile is built from your visit.
           </td>
@@ -145,7 +145,7 @@ const analyticsEnabled = Boolean(
           <td class="border border-[var(--border)] p-2.5">Cookie (Microsoft Clarity)</td>
           <td class="border border-[var(--border)] p-2.5">
             Aggregate interaction and scroll measurement used to find broken pages. Only set
-            if a Clarity project ID is configured —
+            if a Clarity project ID is configured
             {microsoftClarityId ? ' currently enabled.' : ' currently disabled.'}
           </td>
           <td class="border border-[var(--border)] p-2.5">Up to 1 year / 1 day</td>
@@ -155,7 +155,7 @@ const analyticsEnabled = Boolean(
           <td class="border border-[var(--border)] p-2.5">Cloudflare Web Analytics</td>
           <td class="border border-[var(--border)] p-2.5">
             Cookieless page-view counting. Sets no cookie and no local storage. Only loaded
-            if a beacon token is configured —
+            if a beacon token is configured
             {cloudflareAnalyticsToken ? ' currently enabled.' : ' currently disabled.'}
           </td>
           <td class="border border-[var(--border)] p-2.5">Not applicable</td>
@@ -169,7 +169,7 @@ const analyticsEnabled = Boolean(
     Analytics on this site is optional infrastructure. When no provider ID is set in the
     site configuration, no analytics script is injected into the page and your browser
     never contacts the provider. When one is set, it is used only to see which articles are
-    read and which pages are broken — never for advertising, never shared with ad networks,
+    read and which pages are broken: never for advertising, never shared with ad networks,
     and never used to identify you personally. Whatever is active is named in the
     <a href="/privacy-policy/">privacy policy</a>.
   </p>
@@ -185,19 +185,19 @@ const analyticsEnabled = Boolean(
   <h2>How to control this</h2>
   <ul>
     <li>
-      <strong>Block or delete cookies</strong> — every major browser supports this under
+      <strong>Block or delete cookies</strong>: every major browser supports this under
       Privacy or Site Settings, per site or globally.
     </li>
     <li>
-      <strong>Clear local storage</strong> — this resets your theme preference, after which
+      <strong>Clear local storage</strong>: this resets your theme preference, after which
       the site follows your operating system setting again.
     </li>
     <li>
-      <strong>Opt out of GA4 specifically</strong> — Google publishes a browser add-on that
+      <strong>Opt out of GA4 specifically</strong>: Google publishes a browser add-on that
       blocks its analytics scripts everywhere, if that provider is ever enabled here.
     </li>
     <li>
-      <strong>Use a content blocker</strong> — a standard tracker blocker removes the
+      <strong>Use a content blocker</strong>: a standard tracker blocker removes the
       optional analytics requests entirely.
     </li>
   </ul>

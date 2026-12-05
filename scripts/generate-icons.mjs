@@ -2,7 +2,7 @@
  * Generates the brand mark and every raster icon referenced by
  * site.webmanifest and BaseHead.
  *
- * Run manually (`npm run icons`) and commit the output — the deploy build must
+ * Run manually (`npm run icons`) and commit the output: the deploy build must
  * not depend on sharp or on system fonts being present in the CI container.
  *
  * The glyph is kept identical to `src/components/Logo.astro`. If you change one,
@@ -37,7 +37,7 @@ const glyph = (gradientId) => `
 
 /**
  * A full icon at `size`, with `padding` of safe zone and `radius` corners.
- * `flat` fills with a solid colour instead of the gradient — used for the
+ * `flat` fills with a solid colour instead of the gradient: used for the
  * maskable icon, where launchers may crop into the corners.
  */
 const mark = (size, padding, radius, { flat = false } = {}) => {
@@ -63,7 +63,7 @@ const jobs = [
   ['icon-192.png', 192, 22, 44, {}],
   ['icon-512.png', 512, 58, 118, {}],
   // Maskable icons need ~20% safe-zone padding on all sides and must fill the
-  // full square — launchers crop them to their own shape.
+  // full square: launchers crop them to their own shape.
   ['icon-maskable-512.png', 512, 128, 0, { flat: true }],
   ['favicon-32.png', 32, 3, 7, {}],
   ['favicon-16.png', 16, 1, 4, {}],

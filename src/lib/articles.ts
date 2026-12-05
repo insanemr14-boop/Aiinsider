@@ -8,7 +8,7 @@ const WPM = 225;
 
 /**
  * Estimate reading time from the raw article body.
- * Code blocks are counted at a reduced weight — people scan code, they do not
+ * Code blocks are counted at a reduced weight: people scan code, they do not
  * read it at prose speed.
  */
 export function estimateReadingTime(body: string | undefined): number {
@@ -88,7 +88,7 @@ export async function getEditorsPicks(limit = 4): Promise<Article[]> {
 }
 
 /**
- * Trending is a deterministic proxy — no analytics at build time. Ranks by
+ * Trending is a deterministic proxy: no analytics at build time. Ranks by
  * recency weighted by how well-connected an article is within the taxonomy
  * (shared tags), which surfaces hub content rather than just the newest post.
  */
@@ -109,7 +109,7 @@ export async function getTrendingArticles(limit = 5): Promise<Article[]> {
       (sum, t) => sum + (tagFrequency.get(t) ?? 0),
       0
     );
-    // An explicit `trending: true` in front matter outranks the heuristic —
+    // An explicit `trending: true` in front matter outranks the heuristic
     // the editorial desk can always override the computed ordering.
     const score =
       recency * 10 +

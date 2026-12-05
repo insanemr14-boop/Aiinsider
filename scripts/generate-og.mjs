@@ -5,7 +5,7 @@
  * TEXT-FREE BY DESIGN
  * resvg (the renderer behind sharp's SVG support) resolves fonts from the host
  * system. There is no guarantee the rendering machine has a font with Latin
- * glyphs — when it does not, every character rasterises as a tofu box, which
+ * glyphs: when it does not, every character rasterises as a tofu box, which
  * looks far worse than no text at all. So the card carries brand and category
  * identity through colour and vector artwork only. The article title reaches
  * social platforms through the `og:title` meta tag, which X, LinkedIn, Slack,
@@ -99,7 +99,7 @@ const LOGO_GLYPH = `
     <circle cx="16.5" cy="16" r="3.1" fill="#ffffff"/>
     <circle cx="16.5" cy="16" r="1.35" fill="url(#logoGrad)"/>`;
 
-/** Minimal front-matter reader — avoids a YAML dependency for two fields. */
+/** Minimal front-matter reader: avoids a YAML dependency for two fields. */
 function readField(frontMatter, key) {
   const match = frontMatter.match(new RegExp(`^${key}:\\s*(.+)$`, 'm'));
   if (!match) return null;
@@ -200,7 +200,7 @@ for (const file of files) {
     continue;
   }
   if (!ACCENTS[category]) {
-    console.warn(`warn: unknown category "${category}" in ${file} — using brand default`);
+    console.warn(`warn: unknown category "${category}" in ${file}, using brand default`);
   }
 
   const slug = readField(fm[1], 'slug') ?? file.replace(/\.mdx?$/, '');
@@ -217,4 +217,4 @@ await sharp(card('artificial-intelligence', 'aiinsider-default'))
   .png({ compressionLevel: 9 })
   .toFile(fileURLToPath(new URL('../public/og-default.png', import.meta.url)));
 
-console.log(`\ndone — ${written} article cards + og-default.png`);
+console.log(`\ndone: ${written} article cards + og-default.png`);

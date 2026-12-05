@@ -301,7 +301,7 @@ export function softwareApplicationSchema(opts: {
     featureList: opts.features,
     offers: {
       '@type': 'Offer',
-      // Price is intentionally unset — vendor pricing changes constantly and a
+      // Price is intentionally unset: vendor pricing changes constantly and a
       // stale figure in structured data is worse than none at all.
       category: opts.pricing,
 availability: 'https://schema.org/InStock',
@@ -323,8 +323,8 @@ availability: 'https://schema.org/InStock',
 }
 
 /**
- * HowTo node for a prompt-library entry. A prompt is genuinely a procedure —
- * substitute the variables, run against a model — so HowTo is the honest type.
+ * HowTo node for a prompt-library entry. A prompt is genuinely a procedure
+ * substitute the variables, run against a model: so HowTo is the honest type.
  */
 export function promptSchema(opts: {
   path: string;

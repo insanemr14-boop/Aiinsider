@@ -1,6 +1,6 @@
 ---
 /**
- * Resources hub — the site's index of indexes.
+ * Resources hub: the site's index of indexes.
  *
  * Exists for two reasons: readers who want a map of everything, and crawlers
  * that benefit from one page linking to every major surface with descriptive
@@ -27,7 +27,7 @@ const [tools, agents, prompts, articles, tags] = await Promise.all([
 
 const path = '/resources';
 const title = 'AI Resources';
-const description = `Every ${SITE.name} resource in one place — ${articles.length} articles, ${tools.length} AI tools, ${agents.length} AI agents, ${prompts.length} prompts and ${CATEGORIES.length} topic categories.`;
+const description = `Every ${SITE.name} resource in one place: ${articles.length} articles, ${tools.length} AI tools, ${agents.length} AI agents, ${prompts.length} prompts and ${CATEGORIES.length} topic categories.`;
 
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -41,7 +41,7 @@ const HUBS = [
     href: '/tools/',
     count: tools.length,
     unit: 'tools',
-    body: 'Chat assistants, coding tools, image and video generators, automation platforms — assessed against consistent criteria.',
+    body: 'Chat assistants, coding tools, image and video generators, automation platforms: assessed against consistent criteria.',
   },
   {
     label: 'AI Agent Directory',
@@ -97,7 +97,7 @@ const READING = [
           Everything on <span class="text-gradient">{SITE.name}</span>
         </h1>
         <p class="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">
-          A map of the whole site — directories, libraries, archives and the full topic
+          A map of the whole site: directories, libraries, archives and the full topic
           taxonomy. If you are not sure where to start, start here.
         </p>
       </header>

@@ -3,7 +3,7 @@
  *
  * Reproduces the `src/content.config.ts` Zod rules in plain Node so content can
  * be checked without running the Astro build. That matters here because the
- * Astro toolchain's native modules cannot spawn threads on some shared hosts —
+ * Astro toolchain's native modules cannot spawn threads on some shared hosts
  * this script has no native dependencies and runs anywhere.
  *
  * The enums and slug lists are parsed out of the real config files rather than
@@ -88,7 +88,7 @@ async function loadCollection(dir) {
     try {
       data = parseYaml(match[1]);
     } catch (e) {
-      err(`${dir}/${file}`, `invalid YAML — ${e.message.split('\n')[0]}`);
+      err(`${dir}/${file}`, `invalid YAML: ${e.message.split('\n')[0]}`);
       continue;
     }
     if (!data || typeof data !== 'object') {
@@ -119,7 +119,7 @@ const oneOf = (file, data, field, allowed) => {
   const v = data[field];
   if (v === undefined) return;
   if (!allowed.includes(v)) {
-    err(file, `\`${field}\` is "${v}" — must be one of: ${allowed.join(', ')}`);
+    err(file, `\`${field}\` is "${v}", must be one of: ${allowed.join(', ')}`);
   }
 };
 
@@ -196,10 +196,10 @@ for (const { file, data, body } of articles) {
     }
   }
 
-  // Front matter that would be silently ignored is worth flagging — it usually
+  // Front matter that would be silently ignored is worth flagging: it usually
   // means the author expected behaviour they are not getting.
-  if (data.heroImage) warn(file, '`heroImage` set — generated category artwork will be overridden');
-  if (data.readingTime) warn(file, '`readingTime` set — overrides the computed estimate');
+  if (data.heroImage) warn(file, '`heroImage` set: generated category artwork will be overridden');
+  if (data.readingTime) warn(file, '`readingTime` set: overrides the computed estimate');
 
   // SEO description window. A warning, never a build failure.
   const desc = data.seoDescription ?? data.description;
@@ -207,11 +207,11 @@ for (const { file, data, body } of articles) {
     warn(file, `meta description is ${desc.length} chars (ideal 70–165)`);
   }
 
-  // Strip fenced code blocks first — a `# comment` in a bash sample is not a
+  // Strip fenced code blocks first: a `# comment` in a bash sample is not a
   // Markdown heading, and flagging it would train authors to ignore this check.
   const prose = body.replace(/^```[\s\S]*?^```/gm, '');
   if (/^#\s/m.test(prose)) {
-    err(file, 'body contains a level-1 heading — the layout renders the title');
+    err(file, 'body contains a level-1 heading: the layout renders the title');
   }
 
   const words = body.split(/\s+/).filter(Boolean).length;
@@ -219,7 +219,7 @@ for (const { file, data, body } of articles) {
 }
 
 // ---------------------------------------------------------------------------
-// Internal link integrity — the check most likely to catch a real 404.
+// Internal link integrity: the check most likely to catch a real 404.
 // ---------------------------------------------------------------------------
 
 const KNOWN_ROUTES = new Set([
@@ -244,7 +244,7 @@ for (const pr of prompts) promptIds.add(pr.data.slug ?? pr.id);
 const tagSet = new Set(articles.flatMap((a) => a.data.tags ?? []));
 
 function checkLink(file, href) {
-  if (!href.startsWith('/')) return; // external or anchor — not ours to verify
+  if (!href.startsWith('/')) return; // external or anchor: not ours to verify
   const clean = href.split('#')[0].split('?')[0];
   const normalized = clean.endsWith('/') || clean.includes('.') ? clean : `${clean}/`;
 
@@ -328,7 +328,7 @@ function validateDirectoryEntry(entry, allowedCategories, { isAgent = false } = 
     } else if ((data.rating * 2) % 1 !== 0) {
       // The schema permits any value in range; the star row rounds down to the
       // nearest half. Worth noting, not worth failing a build over.
-      warn(file, `\`rating\` ${data.rating} is not a half-point step — stars will round down`);
+      warn(file, `\`rating\` ${data.rating} is not a half-point step: stars will round down`);
     }
   }
 
@@ -397,7 +397,7 @@ for (const { file, data } of prompts) {
 const seen = new Map();
 for (const { file, data, id } of [...articles, ...tools, ...agentEntries, ...prompts]) {
   const key = `${file.split('/')[0]}:${data.slug ?? id}`;
-  if (seen.has(key)) err(file, `duplicate slug — also used by ${seen.get(key)}`);
+  if (seen.has(key)) err(file, `duplicate slug: also used by ${seen.get(key)}`);
   else seen.set(key, file);
 }
 

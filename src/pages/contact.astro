@@ -29,7 +29,7 @@ const faqs = [
   {
     question: 'Do you take paid placements or sponsored reviews?',
     answer:
-      'No. We do not accept payment in exchange for a directory listing, a rating, or a review outcome. Sponsorship never influences editorial judgement — the reasoning is set out in our editorial policy.',
+      'No. We do not accept payment in exchange for a directory listing, a rating, or a review outcome. Sponsorship never influences editorial judgement: the reasoning is set out in our editorial policy.',
   },
   {
     question: 'What happens to the details I submit?',
@@ -49,8 +49,8 @@ const telHref = org.telephone ? `tel:${org.telephone.replace(/[^\d+]/g, '')}` : 
 
 <PageLayout
   title="Contact"
-  description={`Get in touch with the ${SITE.name} desk — story tips, corrections, AI tool submissions for the directory, and partnership or press enquiries.`}
-  lede="Tips, corrections, tool submissions and press — here is how to reach the right desk."
+  description={`Get in touch with the ${SITE.name} desk: story tips, corrections, AI tool submissions for the directory, and partnership or press enquiries.`}
+  lede="Tips, corrections, tool submissions and press: here is how to reach the right desk."
 >
   <p>
     Everything reaches one address:
@@ -143,7 +143,7 @@ const telHref = org.telephone ? `tel:${org.telephone.replace(/[^\d+]/g, '')}` : 
       <p>
         {SITE.name} is published and operated by <strong>{org.operatedBy}</strong>
         {addressLine ? `, ${addressLine}` : ''}. Commercial and editorial enquiries both go
-        to the address above — see the <a href="/disclaimer/">disclaimer</a> for how the two
+        to the address above: see the <a href="/disclaimer/">disclaimer</a> for how the two
         are kept separate.
       </p>
     )
@@ -153,7 +153,7 @@ const telHref = org.telephone ? `tel:${org.telephone.replace(/[^\d+]/g, '')}` : 
   <p>
     Subject line <code>TIP</code>. Model releases, research you think is being under-covered,
     a lab or product story with something behind it, or a build you have shipped that would
-    make a good tutorial. Include links to primary sources — a paper, a repo, a changelog, a
+    make a good tutorial. Include links to primary sources: a paper, a repo, a changelog, a
     model card. Tips backed by documents get read first.
   </p>
   <p>
@@ -181,7 +181,7 @@ const telHref = org.telephone ? `tel:${org.telephone.replace(/[^\d+]/g, '')}` : 
   <ul>
     <li>Product name, homepage URL and a one-sentence description of what it does.</li>
     <li>The category it belongs in and what it competes with.</li>
-    <li>Pricing structure — free tier, individual plan, team, enterprise.</li>
+    <li>Pricing structure: free tier, individual plan, team, enterprise.</li>
     <li>Docs or API reference, and a way for us to try it without a sales call.</li>
   </ul>
   <p>
@@ -195,13 +195,13 @@ const telHref = org.telephone ? `tel:${org.telephone.replace(/[^\d+]/g, '')}` : 
     Subject line <code>PARTNER</code> for sponsorship, syndication, licensing or content
     partnerships, and <code>PRESS</code> for interview requests, commentary or analyst
     briefings. Include your deadline. Sponsorship never buys editorial coverage or a
-    directory position — the two are handled separately and disclosed where relevant.
+    directory position: the two are handled separately and disclosed where relevant.
   </p>
 
   <h2>Website and security issues</h2>
   <p>
     Subject line <code>SECURITY</code> for a vulnerability in this site, or
-    <code>BUG</code> for anything broken — a dead link, a rendering problem, a bad search
+    <code>BUG</code> for anything broken: a dead link, a rendering problem, a bad search
     result. Include the URL and your browser. We do not run a paid bounty, and we will
     credit reporters who want credit.
   </p>

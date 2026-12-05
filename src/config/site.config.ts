@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SITE CONFIGURATION — the single tenant switch for this codebase.
+ * SITE CONFIGURATION: the single tenant switch for this codebase.
  * ============================================================================
  *
  * This platform is designed to power multiple publications from one codebase.
@@ -66,7 +66,7 @@ export interface SiteConfig {
     rss: string;
   };
   /**
-   * Analytics placeholders. Leave empty to disable — nothing is injected and
+   * Analytics placeholders. Leave empty to disable: nothing is injected and
    * no third-party origin is contacted until an ID is supplied.
    */
   analytics: {
@@ -112,7 +112,7 @@ export const SITE: SiteConfig = {
   url: 'https://aiinsider.dpdns.org',
   tagline: 'Explore the Future of Artificial Intelligence',
   description:
-    'AIInsider covers AI news, AI tools, AI agents, LLMs, automation and coding — independent analysis, hands-on tutorials and honest reviews for people who build with AI.',
+    'AIInsider covers AI news, AI tools, AI agents, LLMs, automation and coding: independent analysis, hands-on tutorials and honest reviews for people who build with AI.',
   locale: 'en_US',
   language: 'en',
   themeColor: '#6366F1',
@@ -159,7 +159,7 @@ export const SITE: SiteConfig = {
     // Shared RioCloud lead endpoint: signups arrive by email at info@riocloudsolutions.com.
     endpoint: 'https://dentistseo.dpdns.org/api/lead',
     heading: 'The AIInsider Briefing',
-    body: 'The AI signal without the hype — new models, tools worth your time and what actually shipped. One email, no vendor pitches.',
+    body: 'The AI signal without the hype: new models, tools worth your time and what actually shipped. One email, no vendor pitches.',
     buttonLabel: 'Subscribe',
   },
 
@@ -254,7 +254,7 @@ export const FOOTER_NAV = [
  *
  * Archives below the threshold are served `noindex, follow` and kept out of the
  * sitemap. They stay fully browsable and still pass link equity through to the
- * articles — they simply do not compete as landing pages while they are thin.
+ * articles: they simply do not compete as landing pages while they are thin.
  *
  * The problem being solved: 35 category + 70 tag pages against 20 articles is a
  * ~5.5:1 ratio of listing pages to real content, and most of those archives wrap
@@ -263,14 +263,14 @@ export const FOOTER_NAV = [
  * content-to-noise ratio, which is precisely the pattern the helpful-content
  * system penalises.
  *
- * Raise these as the archive grows — an archive earns indexing when it reads as
+ * Raise these as the archive grows: an archive earns indexing when it reads as
  * a genuine topic hub rather than a wrapper around one post.
  *
  * Why `category: 2` and not 3: at a threshold of 3, *zero* categories qualify
  * today (the largest holds 2 articles), which would leave the entire category
  * tree noindexed and absent from the sitemap. A taxonomy with no indexable
- * members is its own bad signal. Two articles is a defensible floor — it is the
- * point where a page stops being a wrapper around one post — and categories
+ * members is its own bad signal. Two articles is a defensible floor: it is the
+ * point where a page stops being a wrapper around one post: and categories
  * promote themselves automatically as coverage deepens.
  *
  * The underlying issue is that 35 categories is a wide taxonomy for 20 articles.
@@ -293,7 +293,7 @@ export const CONTENT_TYPES = {
     plural: 'AI News',
     href: '/news/',
     description:
-      'Model launches, funding, research releases and policy moves — what happened in AI and why it matters.',
+      'Model launches, funding, research releases and policy moves: what happened in AI and why it matters.',
   },
   guide: {
     label: 'Tutorial',
@@ -307,7 +307,7 @@ export const CONTENT_TYPES = {
     plural: 'Reviews',
     href: '/reviews/',
     description:
-      'Independent, hands-on reviews of AI tools and platforms — what they are genuinely good at, and where they fall down.',
+      'Independent, hands-on reviews of AI tools and platforms: what they are genuinely good at, and where they fall down.',
   },
   comparison: {
     label: 'Comparison',
@@ -333,13 +333,13 @@ export type ContentType = keyof typeof CONTENT_TYPES;
  * Separate from SITE because it is commercial copy, not site identity: the
  * articles exist to earn AdSense revenue AND to produce qualified enquiries for
  * RioCloud Solutions, and this is the second half of that. Matched to the
- * niche — a reader who just finished an article on AI tooling is being offered
+ * niche: a reader who just finished an article on AI tooling is being offered
  * help with AI tooling, not a generic "book a call".
  */
 export const LEAD = {
   heading: 'Choosing an AI stack for your team?',
   blurb:
-    'We help companies pick the right AI tools, wire them into existing systems and avoid the ones that quietly do not scale. Tell us what you are trying to build and we will tell you what we would use — no charge for the conversation.',
+    'We help companies pick the right AI tools, wire them into existing systems and avoid the ones that quietly do not scale. Tell us what you are trying to build and we will tell you what we would use: no charge for the conversation.',
   prompt: 'What are you trying to build or automate?',
   button: 'Get a straight answer',
   subject: 'AI stack enquiry',

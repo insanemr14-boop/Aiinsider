@@ -1,6 +1,6 @@
 ---
 /**
- * Detail page for a directory entry — shared by /tools/[slug] and
+ * Detail page for a directory entry: shared by /tools/[slug] and
  * /agents/[slug], which use the same schema.
  *
  * One layout rather than two near-identical pages: the only difference between
@@ -40,7 +40,7 @@ const { item, base, baseLabel, related } = Astro.props;
 const d = item.data;
 
 const path = `/${base}/${slugOfItem(item)}`;
-const title = d.seoTitle ?? `${d.name} — Review, Features and Pricing`;
+const title = d.seoTitle ?? `${d.name}: Review, Features and Pricing`;
 const description = d.seoDescription ?? d.description;
 
 const crumbs = [
@@ -293,7 +293,7 @@ const specs = [
 
         <p class="mt-4 px-1 text-xs leading-relaxed text-[var(--text-subtle)]">
           {SITE.name} takes no payment for directory inclusion or placement. Pricing and
-          capabilities change frequently — always confirm on the vendor's own site
+          capabilities change frequently: always confirm on the vendor's own site
           before committing.
         </p>
       </aside>

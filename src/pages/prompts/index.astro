@@ -5,7 +5,7 @@
  * Prompts are grouped by category and filtered client-side by the same
  * enhancement used on the directory pages. The `data-pricing` attribute the
  * filter expects is set to a constant here so the pricing facet collapses to a
- * single inert option — cheaper than forking the filter component.
+ * single inert option: cheaper than forking the filter component.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
@@ -21,7 +21,7 @@ const categories = categoryFacets(prompts);
 
 const path = '/prompts';
 const title = 'AI Prompt Library';
-const description = `${prompts.length} production-tested prompts for writing, coding, research, marketing, data analysis and agents — each with its variables, the models it was tested on, and why it works.`;
+const description = `${prompts.length} production-tested prompts for writing, coding, research, marketing, data analysis and agents: each with its variables, the models it was tested on, and why it works.`;
 
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -58,14 +58,14 @@ const crumbs = [
         <p class="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">
           Copy-ready prompts that hold up in real work. Every entry lists the variables
           you need to fill in, the models it has been tested against, and a short note
-          on the technique it uses — so you can adapt it rather than just paste it.
+          on the technique it uses: so you can adapt it rather than just paste it.
         </p>
       </header>
     </div>
   </div>
 
   <div class="container-page pb-16">
-    {/* Category chips. Anchor links rather than JS — the page is short enough
+    {/* Category chips. Anchor links rather than JS: the page is short enough
         that jumping to a section beats filtering, and it works everywhere. */}
     <nav aria-label="Prompt categories" class="glass mb-8 flex flex-wrap gap-1.5 p-4">
       {

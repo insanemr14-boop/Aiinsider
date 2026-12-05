@@ -17,7 +17,7 @@ export const getStaticPaths = (async () => {
     params: { slug: slugOfItem(prompt) },
     props: {
       prompt,
-      // Same-category prompts make the most useful "next" list here — a prompt
+      // Same-category prompts make the most useful "next" list here: a prompt
       // is chosen by task, not by recency.
       related: prompts
         .filter((p) => p.id !== prompt.id && p.data.category === prompt.data.category)
@@ -36,7 +36,7 @@ const d = prompt.data;
 const { Content } = await render(prompt);
 
 const path = `/prompts/${slugOfItem(prompt)}`;
-const title = d.seoTitle ?? `${d.title} — AI Prompt Template`;
+const title = d.seoTitle ?? `${d.title}: AI Prompt Template`;
 const description = d.seoDescription ?? d.description;
 
 const crumbs = [

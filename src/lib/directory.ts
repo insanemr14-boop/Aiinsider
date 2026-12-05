@@ -61,7 +61,7 @@ export function promptUrl(item: Prompt): string {
  * Directory ordering: featured first, then by rating, then alphabetically.
  * Unrated entries sort below rated ones rather than being treated as zero,
  * so a new entry awaiting review does not land at the bottom of the page by
- * accident — it lands with its peers.
+ * accident: it lands with its peers.
  */
 function byDirectoryRank(a: DirectoryItem, b: DirectoryItem): number {
   if (a.data.featured !== b.data.featured) return a.data.featured ? -1 : 1;

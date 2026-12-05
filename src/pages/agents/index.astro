@@ -1,7 +1,7 @@
 ---
 /**
- * AI Agent Directory index. Structurally identical to /tools — same schema,
- * same card, different taxonomy — so the two stay visually consistent.
+ * AI Agent Directory index. Structurally identical to /tools: same schema,
+ * same card, different taxonomy: so the two stay visually consistent.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
@@ -31,7 +31,7 @@ const pricing = [...new Set(agents.map((a) => a.data.pricing))]
 
 const path = '/agents';
 const title = 'AI Agent Directory';
-const description = `A directory of ${agents.length} AI agents and agent frameworks — coding agents, browser agents, research agents and orchestration libraries, with runtime, autonomy level and MCP support for each.`;
+const description = `A directory of ${agents.length} AI agents and agent frameworks: coding agents, browser agents, research agents and orchestration libraries, with runtime, autonomy level and MCP support for each.`;
 
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -73,7 +73,7 @@ const crumbs = [
         <p class="mt-4 text-lg leading-relaxed text-[var(--text-muted)]">
           Agents that plan, call tools and act on your behalf. Each entry records where
           it runs, how much autonomy it is designed for, and whether it speaks the
-          Model Context Protocol — the three things that decide whether it fits your
+          Model Context Protocol: the three things that decide whether it fits your
           stack.
         </p>
       </header>

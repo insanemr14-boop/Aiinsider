@@ -5,17 +5,17 @@ import { getPublishedArticles, slugOf, type Article } from '../lib/articles';
 import { getTools, getAgents, getPrompts, slugOfItem } from '../lib/directory';
 
 /**
- * `/llms.txt` — a structured map of the site for AI crawlers.
+ * `/llms.txt`: a structured map of the site for AI crawlers.
  *
  * HONEST SCOPE NOTE: Google has stated publicly that Google Search, including
- * its generative AI features, ignores llms.txt entirely — it "won't harm (nor
+ * its generative AI features, ignores llms.txt entirely: it "won't harm (nor
  * help)" visibility there, and Mueller called the discovery use case "a dead
  * end". This file is therefore *not* a Google ranking lever and must never be
  * sold as one. It is published because it is nearly free to generate and some
  * non-Google AI clients do read it.
  *
  * It is generated from the live collections rather than hand-maintained, so it
- * cannot drift out of date the way a static file would — which is the only way
+ * cannot drift out of date the way a static file would: which is the only way
  * a file like this stays worth serving.
  */
 
@@ -51,7 +51,7 @@ export const GET: APIRoute = async () => {
 
 ${SITE.name} is an independent AI publication covering AI news, tools, agents,
 LLMs, automation, coding and tutorials. Every article is served as pre-rendered
-static HTML — no JavaScript is required to read any content on this site.
+static HTML: no JavaScript is required to read any content on this site.
 
 Editorial policy: we do not accept payment for coverage, directory inclusion,
 placement or ratings. We do not publish invented benchmark figures or prices;
@@ -121,7 +121,7 @@ ${line('Resources', '/resources/', 'A map of every surface on the site.')}`);
   // ---------- Publisher facts ----------
   sections.push(`## About the publisher
 
-- Publication: ${SITE.name} — ${SITE.tagline}
+- Publication: ${SITE.name}, ${SITE.tagline}
 - Operated by: ${org.operatedBy ?? org.legalName}${
     org.address ? ` (${org.address.locality}, ${org.address.countryName})` : ''
   }

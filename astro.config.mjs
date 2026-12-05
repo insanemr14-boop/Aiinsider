@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 /**
  * Astro configuration.
  *
- * Output is fully static so the host — GitHub Pages or Cloudflare Pages —
+ * Output is fully static so the host, GitHub Pages or Cloudflare Pages
  * serves pre-rendered HTML with no adapter and no server runtime. `site`
  * drives canonical URLs, the sitemap and RSS, so it must match the production
  * domain exactly. Changing it without changing `SITE.url` in

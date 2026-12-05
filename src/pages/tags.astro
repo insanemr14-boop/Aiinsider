@@ -1,6 +1,6 @@
 ---
 /**
- * Trending Topics — every tag in use, sized by how much has been written about
+ * Trending Topics: every tag in use, sized by how much has been written about
  * it. Doubles as the site's internal-link hub for long-tail queries.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -15,7 +15,7 @@ const max = tags[0]?.count ?? 1;
 
 const path = '/tags';
 const title = 'Trending AI Topics';
-const description = `Every topic covered on ${SITE.name} — ${tags.length} tags spanning AI models, agents, coding tools, automation and research, ranked by depth of coverage.`;
+const description = `Every topic covered on ${SITE.name}: ${tags.length} tags spanning AI models, agents, coding tools, automation and research, ranked by depth of coverage.`;
 
 const crumbs = [
   { name: 'Home', href: '/' },
@@ -23,7 +23,7 @@ const crumbs = [
 ];
 
 /**
- * Tag weight drives type size. Three steps rather than a continuous scale —
+ * Tag weight drives type size. Three steps rather than a continuous scale
  * a true cloud with dozens of sizes is unreadable and hurts scannability.
  */
 function weightOf(count: number): 'lg' | 'md' | 'sm' {
@@ -97,7 +97,7 @@ const SIZE_CLASS = {
         </ul>
       ) : (
         <p class="glass px-6 py-12 text-center text-sm text-[var(--text-muted)]">
-          No topics yet — they appear here as articles are published.
+          No topics yet: they appear here as articles are published.
         </p>
       )
     }

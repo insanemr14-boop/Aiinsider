@@ -11,8 +11,8 @@ import { AUTHOR_SLUGS } from './config/authors';
  * application code.
  *
  * Validation philosophy: fail the build on anything that would produce a
- * *broken page* (missing title, unknown category, bad date). Warn — via
- * `npm run seo:check` — on anything that is merely *suboptimal* (a meta
+ * *broken page* (missing title, unknown category, bad date). Warn: via
+ * `npm run seo:check`: on anything that is merely *suboptimal* (a meta
  * description outside the ideal 70-160 character window). A publication should
  * not lose a deploy because a description ran three characters long.
  */
@@ -69,7 +69,7 @@ const articles = defineCollection({
 /**
  * Shared shape for directory entries (tools and agents). Both render through
  * the same card and detail templates, so they must stay structurally
- * identical — only the taxonomy differs.
+ * identical: only the taxonomy differs.
  */
 const directoryEntry = {
   name: z.string().min(1).max(80),
@@ -111,7 +111,7 @@ const tools = defineCollection({
   loader: glob({ base: './content/tools', pattern: '**/*.{md,mdx}' }),
   schema: z.object({
     ...directoryEntry,
-    /** Tool directory taxonomy — drives the filter chips on /tools. */
+    /** Tool directory taxonomy: drives the filter chips on /tools. */
     category: z.enum([
       'Chat Assistants',
       'Coding',
@@ -130,7 +130,7 @@ const agents = defineCollection({
   loader: glob({ base: './content/agents', pattern: '**/*.{md,mdx}' }),
   schema: z.object({
     ...directoryEntry,
-    /** Agent directory taxonomy — drives the filter chips on /agents. */
+    /** Agent directory taxonomy: drives the filter chips on /agents. */
     category: z.enum([
       'Coding Agents',
       'Research Agents',
@@ -150,7 +150,7 @@ const agents = defineCollection({
 
 /**
  * Prompt library. Prompts are short and highly structured, so they are stored
- * entirely in front matter — the Markdown body is optional commentary.
+ * entirely in front matter: the Markdown body is optional commentary.
  */
 const prompts = defineCollection({
   loader: glob({ base: './content/prompts', pattern: '**/*.{md,mdx}' }),
@@ -181,7 +181,7 @@ const prompts = defineCollection({
     models: z.array(z.string()).default([]),
     /** Optional worked example of the prompt's output. */
     exampleOutput: z.string().optional(),
-    /** Why this prompt works — shown under the prompt block. */
+    /** Why this prompt works: shown under the prompt block. */
     notes: z.string().optional(),
 
     tags: z.array(z.string()).default([]),

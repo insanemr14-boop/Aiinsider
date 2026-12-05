@@ -10,13 +10,13 @@ import { getTools, getAgents, getPrompts, slugOfItem } from '../lib/directory';
  *
  * Three reasons for owning it:
  *   1. One conventional `/sitemap.xml` URL, which is what people and SEO tools
- *      look for — not `sitemap-index.xml` pointing at a shard.
+ *      look for: not `sitemap-index.xml` pointing at a shard.
  *   2. Real per-item `lastmod` dates taken from front matter, instead of the
  *      build timestamp the integration stamps on every entry. A sitemap that
  *      claims every page changed at once is a sitemap crawlers learn to ignore.
  *   3. Only index-worthy URLs. Paginated archives past page 1 are `noindex`
  *      (see ArchiveLayout), thin category and tag archives are `noindex` below
- *      INDEX_THRESHOLDS, and `/search` is disallowed in robots.txt — listing any
+ *      INDEX_THRESHOLDS, and `/search` is disallowed in robots.txt: listing any
  *      of them would contradict a directive we set elsewhere, and a sitemap that
  *      advertises noindexed URLs just burns crawl budget arguing with itself.
  *
@@ -25,7 +25,7 @@ import { getTools, getAgents, getPrompts, slugOfItem } from '../lib/directory';
  * route type, add it here.
  */
 
-/** Matches `build.format: 'directory'` — every page URL ends in a slash. */
+/** Matches `build.format: 'directory'`: every page URL ends in a slash. */
 const abs = (path: string) => new URL(path, SITE.url).toString();
 
 const iso = (date: Date) => date.toISOString().split('T')[0];
@@ -46,7 +46,7 @@ export const GET: APIRoute = async () => {
     getPrompts(),
   ]);
 
-  /** Newest publish/update date in a set — the archive's honest lastmod. */
+  /** Newest publish/update date in a set: the archive's honest lastmod. */
   const freshest = (list: Article[]): string | undefined => {
     if (!list.length) return undefined;
     const newest = list.reduce((max, a) => {
@@ -66,7 +66,7 @@ export const GET: APIRoute = async () => {
   for (const type of ['news', 'guide', 'review', 'comparison'] as const) {
     const list = articles.filter((a) => a.data.type === type);
     entries.push({
-      // `href` already carries its trailing slash — appending another would
+      // `href` already carries its trailing slash: appending another would
       // emit `/news//`, a URL that 301s and is not the canonical.
       loc: abs(CONTENT_TYPES[type].href),
       lastmod: freshest(list),
@@ -136,7 +136,7 @@ export const GET: APIRoute = async () => {
 
   // ---------- Category archives ----------
   // Thin and empty categories are still built and still linked from /categories/
-  // (see the category route) — they are simply `noindex` until they hold enough
+  // (see the category route): they are simply `noindex` until they hold enough
   // to stand as a landing page, so submitting them here would contradict the
   // robots meta the page itself serves.
   for (const category of CATEGORIES) {
@@ -165,7 +165,7 @@ export const GET: APIRoute = async () => {
   }
 
   // ---------- Author pages ----------
-  // An author page earns its place as soon as it has a byline attached — the
+  // An author page earns its place as soon as it has a byline attached: the
   // page carries a real bio and credentials, so one article is enough.
   for (const author of AUTHORS) {
     const written = articles.filter((a) => a.data.author === author.slug);
